@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will MILLETS-2027 take place?",
     answer:
-      "MILLETS-2027 will take place in 2027. The exact dates and venue will be announced soon.",
+      "MILLETS-2027 will be held on April 26–27, 2027, in Barcelona, Spain",
   },
   {
     question: "What are the highlights of MILLETS-2027?",
